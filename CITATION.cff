@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: kubernetes-diagnostics-mcp-server
+message: "An MCP server exposing Kubernetes diagnostic tools over a 280k-event synthetic cluster, with an anomaly-detection benchmark."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-01-20"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server"

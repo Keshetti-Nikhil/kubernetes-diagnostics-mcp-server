@@ -1,0 +1,33 @@
+?   	github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server/cmd/k8sdiag	[no test files]
+=== RUN   TestRunProducesAllMethods
+--- PASS: TestRunProducesAllMethods (0.07s)
+=== RUN   TestCorrelationBeatsRestartThresholdF1
+--- PASS: TestCorrelationBeatsRestartThresholdF1 (0.06s)
+=== RUN   TestRootCauseAccuracyIsReasonable
+--- PASS: TestRootCauseAccuracyIsReasonable (0.05s)
+PASS
+ok  	github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server/internal/bench	1.462s
+=== RUN   TestGenerateDeterministic
+--- PASS: TestGenerateDeterministic (0.00s)
+=== RUN   TestEventCountMatchesSpec
+--- PASS: TestEventCountMatchesSpec (0.00s)
+=== RUN   TestFaultyPodsEmitSignatureEvents
+--- PASS: TestFaultyPodsEmitSignatureEvents (0.01s)
+PASS
+ok  	github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server/internal/cluster	1.522s
+=== RUN   TestInitialize
+--- PASS: TestInitialize (0.00s)
+=== RUN   TestToolsListHasRegisteredTool
+--- PASS: TestToolsListHasRegisteredTool (0.00s)
+=== RUN   TestToolsCallReturnsContent
+--- PASS: TestToolsCallReturnsContent (0.00s)
+=== RUN   TestUnknownToolErrors
+--- PASS: TestUnknownToolErrors (0.00s)
+=== RUN   TestUnknownMethodErrors
+--- PASS: TestUnknownMethodErrors (0.00s)
+=== RUN   TestServeRoundTrip
+--- PASS: TestServeRoundTrip (0.00s)
+PASS
+ok  	github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server/internal/mcp	1.937s
+?   	github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server/internal/tools	[no test files]
+?   	github.com/Keshetti-Nikhil/kubernetes-diagnostics-mcp-server/internal/viz	[no test files]

@@ -1,0 +1,4 @@
+/runs/
+*.out
+.DS_Store
+/bin/
